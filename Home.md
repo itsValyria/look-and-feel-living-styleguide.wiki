@@ -17,10 +17,10 @@ Wij hebben als opdrachtgever de Hallen, en ons groepje bestaat uit Bibek, Koen, 
 
 ## 👤 Individueel
 
-> Ryan
-> Bibek
-> Zainab
-> Koen
-> Eva
+> Ryan <br>
+> Bibek <br>
+> Zainab <br>
+> Koen <br>
+> Eva <br>
 
 
