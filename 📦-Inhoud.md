@@ -4,6 +4,10 @@ Welkom op de repository van onze living styleguide.
 
 Wij hebben als opdrachtgever de Hallen, en ons groepje bestaat uit Bibek, Koen, Ryan, Zainab en Eva.
 
+Voor deze opdracht hebben wij eerst gezamenlijk een Miro board gemaakt, waarin wij al onze website componenten zoals buttons, interactive elements, headers en dergelijke met elkaar vergelijken. Daarna zijn wij aan de slag gegaan om samen een uiteindelijke huisstijl te realiseren.
+
+Deze huisstijl is vervolgens vastgelegd door middel van een living styleguide, dit is een website die wij later eventueel ook kunnen aanpassen als er veranderingen zijn in de huisstijl.
+
 # 🧭 Navigation
 
 ## 🏠 Home
