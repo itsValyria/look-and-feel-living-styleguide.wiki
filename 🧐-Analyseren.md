@@ -1,6 +1,8 @@
 # 📅 13-11-2023 | Gezamenlijk Miro Board
 
-<img width="1300" alt="image" src="https://i.imgur.com/XveWg8c.png">
+<img width="1300" alt="image" src="https://i.imgur.com/0YlMcHV.png">
+<img width="1300" alt="image" src="https://i.imgur.com/cCQoldM.png">
+<img width="1300" alt="image" src="https://i.imgur.com/PrLu4eY.png">
 
 # 📅 13-11-2023 | Koen
 
