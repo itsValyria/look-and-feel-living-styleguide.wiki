@@ -21,7 +21,8 @@ We zijn gezamenlijk begonnen met het invullen van het Miro board. Dit bestaat ui
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
     <title>Styleguide | De Hallen</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-  </head>```
+  </head>
+```
 # 📅 13-11-2023 | Zainab
 
 # 📅 13-11-2023 | Eva
