@@ -10,7 +10,7 @@
 
 # 📅 13-11-2023 | Ryan
 
-We zijn gezamenlijk begonnen met het invullen van het Miro board. Dit bestaat uit content van de website van Koen, Bibek en ik, De Hallen, De website van Zainab en de website van Eva. Uit dit board hebben we afgesproken waar onze style guide uit gaat bestaan. We zijn toen de taken gaan verdelen, dit kan je terugvinden in issues. Iedereen nam 2 secties op zich. Ik koos voor Icons en Forms. Ik ben begonnen met Icons. Eerst had ik de foto's van het Miro board gekopieerd naar de HTML. Na feedback van Koop te hebben ontvangen heb ik de foto's eruit gehaald en vervangen met links. Dit moet zodat gebruikers van de stylesheet direct het icoon kunnen overnemen en niet nog het icoon te hoeven opzoeken op het internet.
+We zijn gezamenlijk begonnen met het invullen van het Miro board. Dit bestaat uit content van de website van Koen, Bibek en ik, De Hallen, De website van Zainab en de website van Eva. Uit dit board hebben we afgesproken waar onze style guide uit gaat bestaan. We zijn toen de taken gaan verdelen, dit kan je terugvinden in issues. Iedereen nam 2 secties op zich. Ik koos voor Icons en Forms. Ik ben begonnen met Icons. Eerst had ik de foto's van het Miro board gekopieerd naar de HTML. Na feedback van Koop te hebben ontvangen heb ik de foto's eruit gehaald en vervangen met links. Dit moet zodat gebruikers van de stylesheet direct het icoon kunnen overnemen en niet nog het icoon te hoeven opzoeken op het internet. In de onderstaande code zie je dat ik de stylesheet van Google fonts heb gekopieerd in de head section.
   ```HTML
 <head>
     <meta charset="UTF-8" />
@@ -22,6 +22,18 @@ We zijn gezamenlijk begonnen met het invullen van het Miro board. Dit bestaat ui
     <title>Styleguide | De Hallen</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
   </head>
+```
+Vervolgens heb ik de icoontjes geplaatst waar ik ze wou hebben in mijn HTML als volgt:
+```HTML
+ <section id="icons" class="category">
+              <h3>Icons</h3>
+              <span class="material-symbols-outlined" style="font-size: 48px;">
+                search
+                </span>
+                <span class="material-symbols-outlined" style="font-size: 48px">
+                  menu
+                  </span>
+            </section>
 ```
 # 📅 13-11-2023 | Zainab
 
