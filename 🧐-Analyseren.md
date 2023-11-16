@@ -10,6 +10,18 @@
 
 # 📅 13-11-2023 | Ryan
 
+We zijn gezamenlijk begonnen met het invullen van het Miro board. Dit bestaat uit content van de website van Koen, Bibek en ik, De Hallen, De website van Zainab en de website van Eva. Uit dit board hebben we afgesproken waar onze style guide uit gaat bestaan. We zijn toen de taken gaan verdelen, dit kan je terugvinden in issues. Iedereen nam 2 secties op zich. Ik koos voor Icons en Forms. Ik ben begonnen met Icons. Eerst had ik de foto's van het Miro board gekopieerd naar de HTML. Na feedback van Koop te hebben ontvangen heb ik de foto's eruit gehaald en vervangen met links. Dit moet zodat gebruikers van de stylesheet direct het icoon kunnen overnemen en niet nog het icoon te hoeven opzoeken op het internet.
+  ```HTML
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css"> 
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <title>Styleguide | De Hallen</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  </head>```
 # 📅 13-11-2023 | Zainab
 
 # 📅 13-11-2023 | Eva
