@@ -38,6 +38,10 @@ Vervolgens heb ik de icoontjes geplaatst waar ik ze wou hebben in mijn HTML als 
             </section>
 ```
 # 📅 13-11-2023 | Zainab
+In mijn project heb ik ervoor gekozen om deels de huisstijl van de hallen over te nemen. Ik heb dan voornamelijk groen gebruikt, voor de buttons en hover state en de navy blue voor de footer. Maar ik heb ook afgeweken van de kleuren, namelijk dat ik bij cards een soort lichtroze heb gebruikt als secundaire kleur. 
+<img width="450" alt="Scherm­afbeelding 2023-11-17 om 09 14 38" src="https://github.com/itsValyria/look-and-feel-living-styleguide/assets/144009548/dea17027-
+<img width="450" alt="Scherm­afbeelding 2023-11-17 om 09 16 35" src="https://github.com/itsValyria/look-and-feel-living-styleguide/assets/144009548/4b69b8d4-16d5-4896-baff-a581ef12d2f5">
+e1b8-4056-8219-1cdff270a9d9">
 
 # 📅 13-11-2023 | Eva
 
